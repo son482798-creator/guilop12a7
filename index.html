@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Lời Chúc 20/10 Lấp Lánh ✨</title>
+    <style>
+        /* 1. Thiết lập cơ bản và Font */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 2. Nền Gradient Động (Thay thế video) */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 200%; /* Kích thước lớn hơn màn hình */
+            height: 200%;
+            background: linear-gradient(135deg, #ffc0cb, #ff69b4, #8a2be2, #4169e1); /* Hồng nhạt, Hồng đậm, Tím, Xanh */
+            background-size: 400% 400%;
+            animation: moveGradient 15s ease infinite; /* Hiệu ứng nền chuyển động nhẹ nhàng */
+            z-index: -2;
+        }
+
+        @keyframes moveGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 3. Khung nội dung chính */
+        .content {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.95); /* Nền trắng gần như đục */
+            color: #4a148c;
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 90%;
+            transform: scale(0.9);
+            animation: fadeInCard 1.2s forwards cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 4px solid #ff69b4;
+        }
+
+        h1 {
+            color: #e91e63;
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+            animation: scaleIn 1s forwards ease-out;
+            animation-delay: 0.5s;
+        }
+        h2 {
+            color: #880e4f;
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 30px;
+            opacity: 0;
+            animation: fadeInText 1s forwards;
+            animation-delay: 1s;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #311b92;
+            margin-bottom: 20px;
+            opacity: 0;
+            animation: fadeInText 1s forwards;
+        }
+        p:nth-of-type(1) { animation-delay: 1.5s; }
+        p:nth-of-type(2) { animation-delay: 2s; }
+        p:nth-of-type(3) { animation-delay: 2.5s; }
+        p:nth-of-type(4) { animation-delay: 3s; font-weight: bold; color: #d81b60;}
+
+
+        .signature {
+            margin-top: 30px;
+            font-style: italic;
+            font-weight: bold;
+            color: #00897b;
+            font-size: 1.3em;
+            border-top: 2px dashed #ff80ab;
+            padding-top: 10px;
+            opacity: 0;
+            animation: fadeInText 1s forwards;
+            animation-delay: 3.5s;
+        }
+
+        /* 4. Hiệu ứng Lấp lánh (Sparkle / Hạt bụi) */
+        .sparkle {
+            position: fixed; /* Lấp lánh trên toàn màn hình */
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            opacity: 0;
+            animation: twinkle 5s linear infinite;
+            z-index: 0; /* Nằm dưới nội dung chính, trên nền gradient */
+        }
+        /* Cần nhiều hạt lấp lánh hơn để bao phủ toàn màn hình */
+        .sparkle:nth-child(1) { width: 4px; height: 4px; top: 10%; left: 15%; animation-delay: 0s; }
+        .sparkle:nth-child(2) { width: 3px; height: 3px; top: 25%; left: 80%; animation-delay: 1s; }
+        .sparkle:nth-child(3) { width: 5px; height: 5px; top: 50%; left: 30%; animation-delay: 2s; }
+        .sparkle:nth-child(4) { width: 2px; height: 2px; top: 70%; left: 60%; animation-delay: 3s; }
+        .sparkle:nth-child(5) { width: 4px; height: 4px; top: 85%; left: 20%; animation-delay: 4s; }
+        .sparkle:nth-child(6) { width: 3px; height: 3px; top: 5%; left: 50%; animation-delay: 0.5s; }
+        .sparkle:nth-child(7) { width: 5px; height: 5px; top: 40%; left: 90%; animation-delay: 2.5s; }
+        .sparkle:nth-child(8) { width: 4px; height: 4px; top: 90%; left: 50%; animation-delay: 1.5s; }
+        .sparkle:nth-child(9) { width:
